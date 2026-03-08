@@ -1,0 +1,11 @@
+
+fastapi
+uvicorn
+openai
+redis
+langdetect
+openai-whisper
+pydub
+gtts
+psycopg2-binary
+websockets

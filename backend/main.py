@@ -1,0 +1,11 @@
+
+from fastapi import FastAPI
+from backend.websocket_server import router
+
+app = FastAPI()
+
+app.include_router(router)
+
+@app.get("/")
+def health():
+    return {"status": "Voice AI Agent Running"}
